@@ -4,9 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="KkiB1MGI2Z-s7NcokG6KM8nEIj2xRIb5SZhgO56VChE" />
-    <meta http-equiv="refresh" content="1; url=https://uminomae.github.io/project-design-theory/">
     <title>Project Design - pjdhiro</title>
+    <meta name="description" content="プロジェクトデザイン論を探索するノートと素朴体験論のサイト「Project Design」への入口。">
+    <link rel="canonical" href="https://uminomae.github.io/">
     <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:title" content="Project Design - pjdhiro">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://uminomae.github.io/">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -17,19 +21,32 @@
     }
     </script>
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 600px; margin: 80px auto; padding: 0 20px; color: #333; }
-        h1 { font-size: 1.5rem; }
-        ul { list-style: none; padding: 0; }
-        li { margin: 0.8em 0; }
-        a { color: #0969da; text-decoration: none; }
-        a:hover { text-decoration: underline; }
+        html, body { height: 100%; margin: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
+            color: #333;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            text-align: center; padding: 0 20px; box-sizing: border-box;
+        }
+        h1 { font-size: 1rem; font-weight: normal; color: #666; letter-spacing: 0.05em; margin: 0 0 1.5rem; }
+        .main-link {
+            display: inline-block; padding: 1.2rem 2.4rem;
+            border: 1px solid #0969da; border-radius: 10px;
+            color: #0969da; text-decoration: none;
+        }
+        .main-link:hover, .main-link:focus-visible { background: #0969da; color: #fff; }
+        .main-link strong { display: block; font-size: 2rem; font-weight: 600; }
+        .main-link span { display: block; font-size: 0.95rem; margin-top: 0.4rem; }
+        .archive { margin-top: 3rem; font-size: 0.8rem; color: #888; }
+        .archive a { color: #888; }
     </style>
 </head>
 <body>
     <h1>Project Design - pjdhiro</h1>
-    <ul>
-        <li><a href="/project-design-theory/">Project Design</a></li>
-        <li><a href="/pjdhiro/">pjdhiro</a></li>
-    </ul>
+    <a class="main-link" href="/project-design-theory/">
+        <strong>Project Design</strong>
+        <span>プロジェクトデザイン — HOME へ</span>
+    </a>
+    <p class="archive">旧サイト：<a href="/pjdhiro/">pjdhiro</a>（更新を終え、書庫として残しています）</p>
 </body>
 </html>
